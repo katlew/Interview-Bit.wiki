@@ -78,3 +78,4 @@ T(N) = 2 * T(N/2) + constant
 ![](http://s6.postimg.org/6bfegcjbl/Screen_Shot_2015_10_11_at_20_43_10.png)
 ![](http://s6.postimg.org/6bfegcjbl/Screen_Shot_2015_10_11_at_20_43_10.png)
 ![](http://s6.postimg.org/dfx7pdqkx/Screen_Shot_2015_10_11_at_21_20_38.png)
+![](http://s6.postimg.org/c2a67tgpd/Screen_Shot_2015_10_11_at_21_25_15.png)
