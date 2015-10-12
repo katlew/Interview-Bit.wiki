@@ -79,3 +79,8 @@ T(N) = 2 * T(N/2) + constant
 ![](http://s6.postimg.org/6bfegcjbl/Screen_Shot_2015_10_11_at_20_43_10.png)
 ![](http://s6.postimg.org/aoijcihg1/Screen_Shot_2015_10_11_at_21_28_21.png)
 ![](http://s6.postimg.org/c2a67tgpd/Screen_Shot_2015_10_11_at_21_25_15.png)
+![](http://s6.postimg.org/y77rks4pd/image.png)
+![](http://s6.postimg.org/veek0r4cx/image.png)
+![](http://s6.postimg.org/jrufzmh1t/image.png)
+![](http://s6.postimg.org/a8kr65tjl/image.png)
+![](http://s6.postimg.org/4ulyym3td/image.png)
